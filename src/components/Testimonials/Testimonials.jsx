@@ -127,7 +127,7 @@ const review = [
   {
     id: 4,
     name: "Soster",
-    profession: "Astrologer",
+    profession: "Astrologer1",
     rating: 3,
     para: "I can't say enough about this website isproviding awsome . this website isproviding awsome has really helped our business.",
     Image: Customer4,
